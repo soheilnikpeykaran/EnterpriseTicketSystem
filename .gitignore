@@ -1,0 +1,26 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.obj
+*.exe
+*.dll
+*.log
+
+# Dotnet
+bin/
+obj/
+*.db
+*.sqlite
+
+# App settings & secrets
+src/EnterpriseTicketSystem.Api/appsettings.json
+src/EnterpriseTicketSystem.Api/appsettings.Development.json
+
+# Rider / JetBrains
+.idea/
+
+# EF Migrations (اگر خواستید خصوصی بمونه)
+src/EnterpriseTicketSystem.Infrastructure/Migrations/

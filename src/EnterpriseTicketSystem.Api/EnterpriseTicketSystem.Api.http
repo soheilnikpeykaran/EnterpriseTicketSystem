@@ -1,0 +1,6 @@
+@EnterpriseTicketSystem.Api_HostAddress = http://localhost:5221
+
+GET {{EnterpriseTicketSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
